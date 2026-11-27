@@ -10,6 +10,7 @@ import androidx.fragment.app.Fragment
 import com.example.aisyah_3tif.Home.HomeFragment
 import com.example.aisyah_3tif.Message.MessageFragment
 import com.example.aisyah_3tif.More.MoreFragment
+import com.example.aisyah_3tif.Note.NoteFragment
 import com.example.aisyah_3tif.databinding.ActivityBaseBinding
 import com.example.aisyah_3tif.databinding.ActivitySeventhBinding
 
@@ -44,6 +45,10 @@ class BaseActivity : AppCompatActivity() {
 
                 R.id.more -> {
                     replaceFragment(MoreFragment())
+                    true
+                }
+                R.id.note -> {
+                    replaceFragment(NoteFragment())
                     true
                 }
 
